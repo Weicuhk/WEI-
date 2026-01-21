@@ -1,0 +1,5 @@
+{
+  "name": "Copy of StatSize - 科学样本量计算器",
+  "description": "一个专业的样本量计算工具，支持均值比较、比例比较、病例对照研究等多种临床与科研设计，集成 AI 专家解读与可视化分析。",
+  "requestFramePermissions": []
+}
